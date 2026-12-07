@@ -2,3 +2,4 @@
 * text=auto
 openlogic-openjdk-8u502-b07-windows-x64.msi filter=lfs diff=lfs merge=lfs -text
 bhedp1.zip filter=lfs diff=lfs merge=lfs -text
+SmolLM2-360M-Instruct-Q2_K.gguf filter=lfs diff=lfs merge=lfs -text
