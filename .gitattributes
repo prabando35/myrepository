@@ -5,3 +5,4 @@ bhedp1.zip filter=lfs diff=lfs merge=lfs -text
 SmolLM2-360M-Instruct-Q2_K.gguf filter=lfs diff=lfs merge=lfs -text
 smollm2-360m-instruct-q4_k_m.gguf filter=lfs diff=lfs merge=lfs -text
 MusicBeeSetup_3_7.zip filter=lfs diff=lfs merge=lfs -text
+Waiting[[:space:]]Hai[[:space:]]S01p1.mkv filter=lfs diff=lfs merge=lfs -text
